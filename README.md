@@ -83,8 +83,7 @@ What’s Next
 
 Author
 Ana Sousa
-Platform Support Analyst @ The Trade Desk
-LinkedIn (https://www.linkedin.com/in/YOUR_PROFILE) · GitHub (https://github.com/anansousa)
+LinkedIn (https://www.linkedin.com/in/anasousa) · GitHub (https://github.com/anansousa)
 
 
 License
