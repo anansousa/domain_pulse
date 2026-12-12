@@ -2,11 +2,12 @@
 A python CLI tool that automates domain threat intelligence by querying the VirusTotal API. Turning a manual, one-by-one lookup process into a single-command batch report.
 
 
-Problem It Solves
+Problem It Solves:
+
 Security and support teams often need to check whether domains are flagged as malicious, but doing it manually through a web UI, one domain at a time, doesn’t scale. DomainPulse takes a list of domains, queries VirusTotal’s API for each one, and outputs a clean CSV report with verdicts, detection counts, and categories in seconds.
 
 
-What It Does
+What It Does:
 - Accepts a list of domains as input
 - Queries the VirusTotal API v3 (https://developers.virustotal.com/reference/overview) for each domain
 - Extracts: malicious/suspicious/clean verdict, number of security vendors flagging the domain, and domain category
