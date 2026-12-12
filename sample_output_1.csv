@@ -1,0 +1,6 @@
+domain,verdict,malicious_count,suspicious_count,total_engines,category,checked_at
+google.com,clean,0,0,92,search engines,2026-12-12 09:57:35
+github.com,clean,0,0,92,unknown,2026-12-12 09:57:50
+malware.wicar.org,malicious,13,1,92,misc,2026-12-12 09:58:06
+example.com,clean,0,0,92,unknown,2026-12-12 09:58:21
+phishtank.com,clean,0,0,92,computersandsoftware,2026-12-12 09:58:37
