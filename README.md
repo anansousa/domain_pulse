@@ -34,10 +34,8 @@ Create a .env file in the project root:
 
 VIRUSTOTAL_API_KEY=your_api_key_here
 
-Get a free API key at https://www.virustotal.com → Sign up → API Key.
+-> Get a free API key at https://www.virustotal.com 
 
-
-Never commit your .env file. It’s already in .gitignore.
 4. Run the script python domainpulse.py
 
 The script will print progress to the terminal and save a CSV report to the /output folder.
@@ -46,38 +44,33 @@ The script will print progress to the terminal and save a CSV report to the /out
 Project Structure
 domainpulse/
 ├── domainpulse.py        # Main script
-├── domains.txt           # Input: one domain per line
-├── output/               # Generated CSV reports land here
-├── .env                  # Your API key (not committed)
-├── .gitignore            # Excludes .env and output files
+├── output/               # Generated CSV reports
 ├── requirements.txt      # Python dependencies
 └── README.md             # You are here
 
 Dependencies
-
 
 API Rate Limits
 This tool uses the free tier of the VirusTotal API:
 
 --> 4 requests per minute
 --> 500 requests per day
-
-The script automatically waits 15 seconds between requests to stay within limits. For larger domain lists, a paid VirusTotal plan is necessary.
+--> The script automatically waits 15 seconds between requests to stay within limits. For larger domain lists, a paid VirusTotal plan is necessary.
 
 
 What I Learned Building This:
 
 How to authenticate and query a REST API using Python’s requests library
 How to parse nested JSON responses to extract the fields I needed
-How to use python-dotenv to manage API keys securely (no hardcoded secrets)
+How to use python-dotenv to manage API keys securely 
 How to use pandas to structure results and export to CSV
-How to handle rate limiting gracefully with time.sleep()
-Basic project structure and .gitignore best practices for Pytho
+How to handle rate limiting with time.sleep()
+Basic project structure and .gitignore best practices for Python
 
 
 What’s Next
-[ ] Accept domains from a .txt file as CLI input (python domainpulse.py --file domains.txt)
-[ ] Add a --threshold flag to only flag domains above a certain malicious count
+[ ] Accept domains from a .txt file as CLI input (python domainpulse.py | file domains.txt)
+[ ] Add a threshold flag to only flag domains above a certain malicious count
 [ ] Generate an HTML summary report in addition to CSV
 [ ] Integrate with Slack to post alerts for high-risk domains
 [ ] Add support for IP address lookups alongside domains
